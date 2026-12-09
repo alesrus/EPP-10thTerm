@@ -2,7 +2,7 @@
   "enabled": false,
   "name": "Test mission Helsinki",
   "rows": 11,
-  "updated": "2026-12-09T12:37:01.656Z",
+  "updated": "2026-12-09T12:37:27.823Z",
   "meps": [
     {
       "id": 96933,
@@ -25,19 +25,6 @@
       "seat": "3L"
     },
     {
-      "id": 256814,
-      "name": "Zala ČERNILEC TOMAŠIČ",
-      "seat": "3L"
-    },
-    {
-      "id": 28390,
-      "name": "Pilar DEL CASTILLO VERA"
-    },
-    {
-      "id": 257237,
-      "name": "Regina DOHERTY"
-    },
-    {
       "id": 96787,
       "name": "Herbert DORFMANN",
       "seat": "2R"
@@ -45,6 +32,22 @@
     {
       "id": 99945,
       "name": "Lena DÜPONT"
+    },
+    {
+      "id": 256947,
+      "name": "Fredis BELERIS"
+    },
+    {
+      "id": 28122,
+      "name": "David CASA"
+    },
+    {
+      "id": 257028,
+      "name": "Henrik DAHL"
+    },
+    {
+      "id": 277057,
+      "name": "Marie-Sophie CHRIST"
     }
   ]
 }
