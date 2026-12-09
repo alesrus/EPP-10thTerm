@@ -2,7 +2,7 @@
   "enabled": true,
   "name": "Test mission Helsinki",
   "rows": 11,
-  "updated": "2026-12-09T12:37:51.865Z",
+  "updated": "2026-12-09T12:39:41.476Z",
   "meps": [
     {
       "id": 96933,
@@ -13,25 +13,6 @@
       "id": 219652,
       "name": "Matej TONIN",
       "seat": "2R"
-    },
-    {
-      "id": 125104,
-      "name": "Romana TOMC",
-      "seat": "2R"
-    },
-    {
-      "id": 204336,
-      "name": "Miriam LEXMANN",
-      "seat": "3L"
-    },
-    {
-      "id": 96787,
-      "name": "Herbert DORFMANN",
-      "seat": "2R"
-    },
-    {
-      "id": 99945,
-      "name": "Lena DÜPONT"
     },
     {
       "id": 256947,
@@ -48,6 +29,99 @@
     {
       "id": 277057,
       "name": "Marie-Sophie CHRIST"
+    },
+    {
+      "id": 256862,
+      "name": "Dóra DÁVID"
+    },
+    {
+      "id": 257237,
+      "name": "Regina DOHERTY"
+    },
+    {
+      "id": 197473,
+      "name": "Christian DOLESCHAL"
+    },
+    {
+      "id": 1917,
+      "name": "Markus FERBER"
+    },
+    {
+      "id": 96780,
+      "name": "Monika HOHLMEIER"
+    },
+    {
+      "id": 256973,
+      "name": "Stefan KÖHLER"
+    },
+    {
+      "id": 197406,
+      "name": "Arba KOKALARI"
+    },
+    {
+      "id": 95074,
+      "name": "Jeroen LENAERS"
+    },
+    {
+      "id": 204336,
+      "name": "Miriam LEXMANN",
+      "seat": "3L"
+    },
+    {
+      "id": 98341,
+      "name": "Eva MAYDELL"
+    },
+    {
+      "id": 4289,
+      "name": "Angelika NIEBLER"
+    },
+    {
+      "id": 124701,
+      "name": "Luděk NIEDERMAYER"
+    },
+    {
+      "id": 110673,
+      "name": "Ana Miguel PEDRO"
+    },
+    {
+      "id": 257107,
+      "name": "Virgil-Daniel POPESCU"
+    },
+    {
+      "id": 197413,
+      "name": "Karlo RESSLER"
+    },
+    {
+      "id": 98219,
+      "name": "Aura SALLA"
+    },
+    {
+      "id": 256809,
+      "name": "Paulius SAUDARGAS"
+    },
+    {
+      "id": 256889,
+      "name": "Liesbet SOMMEN"
+    },
+    {
+      "id": 204449,
+      "name": "Riho TERRAS"
+    },
+    {
+      "id": 124795,
+      "name": "Flavio TOSI"
+    },
+    {
+      "id": 37324,
+      "name": "Adina VĂLEAN"
+    },
+    {
+      "id": 257045,
+      "name": "Michał WAWRYKIEWICZ"
+    },
+    {
+      "id": 197421,
+      "name": "Isabel WISELER-LIMA"
     }
   ]
 }
