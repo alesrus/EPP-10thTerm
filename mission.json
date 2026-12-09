@@ -2,7 +2,7 @@
   "enabled": false,
   "name": "Test mission Helsinki",
   "rows": 11,
-  "updated": "2026-11-25T18:46:26.966Z",
+  "updated": "2026-12-09T12:37:01.656Z",
   "meps": [
     {
       "id": 96933,
@@ -28,46 +28,6 @@
       "id": 256814,
       "name": "Zala ČERNILEC TOMAŠIČ",
       "seat": "3L"
-    },
-    {
-      "id": 256810,
-      "name": "Mika AALTOLA",
-      "seat": "3R"
-    },
-    {
-      "id": 257043,
-      "name": "Maravillas ABADÍA JOVER",
-      "seat": "2L"
-    },
-    {
-      "id": 197490,
-      "name": "Magdalena ADAMOWICZ",
-      "seat": "5L"
-    },
-    {
-      "id": 256820,
-      "name": "Georgios AFTIAS",
-      "seat": "2R"
-    },
-    {
-      "id": 113523,
-      "name": "Peter AGIUS",
-      "seat": "5L"
-    },
-    {
-      "id": 96808,
-      "name": "Pablo ARIAS ECHEVERRÍA",
-      "seat": "11L"
-    },
-    {
-      "id": 24922,
-      "name": "Pascal ARIMONT",
-      "seat": "4R"
-    },
-    {
-      "id": 197492,
-      "name": "Bartosz ARŁUKOWICZ",
-      "seat": "2L"
     },
     {
       "id": 28390,
