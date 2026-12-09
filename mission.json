@@ -2,13 +2,8 @@
   "enabled": true,
   "name": "AI summit",
   "rows": 11,
-  "updated": "2026-12-09T12:40:57.076Z",
+  "updated": "2026-12-09T13:11:56.348Z",
   "meps": [
-    {
-      "id": 96933,
-      "name": "Milan ZVER",
-      "seat": "2R"
-    },
     {
       "id": 219652,
       "name": "Matej TONIN",
@@ -25,10 +20,6 @@
     {
       "id": 257028,
       "name": "Henrik DAHL"
-    },
-    {
-      "id": 277057,
-      "name": "Marie-Sophie CHRIST"
     },
     {
       "id": 256862,
@@ -68,20 +59,12 @@
       "seat": "3L"
     },
     {
-      "id": 98341,
-      "name": "Eva MAYDELL"
-    },
-    {
       "id": 4289,
       "name": "Angelika NIEBLER"
     },
     {
       "id": 124701,
       "name": "Luděk NIEDERMAYER"
-    },
-    {
-      "id": 110673,
-      "name": "Ana Miguel PEDRO"
     },
     {
       "id": 257107,
@@ -104,24 +87,12 @@
       "name": "Liesbet SOMMEN"
     },
     {
-      "id": 204449,
-      "name": "Riho TERRAS"
-    },
-    {
       "id": 124795,
       "name": "Flavio TOSI"
     },
     {
-      "id": 37324,
-      "name": "Adina VĂLEAN"
-    },
-    {
       "id": 257045,
       "name": "Michał WAWRYKIEWICZ"
-    },
-    {
-      "id": 197421,
-      "name": "Isabel WISELER-LIMA"
     }
   ]
 }
